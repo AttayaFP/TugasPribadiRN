@@ -1,0 +1,21 @@
+node:internal/modules/cjs/loader:502
+      const err = new Error(
+                  ^
+
+Error: Cannot find module 'C:\Mobile\AttayaFiqriPradana_2210019\node_modules\@react-native-community\cli\build\index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:502:19)
+    at Function._findPath (node:internal/modules/cjs/loader:764:18)
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1369:27)
+    at Function.resolve (node:internal/modules/helpers:157:19)
+    at findCommunityCli (C:\Mobile\AttayaFiqriPradana_2210019\node_modules\react-native\cli.js:37:25)
+    at main (C:\Mobile\AttayaFiqriPradana_2210019\node_modules\react-native\cli.js:248:12)
+    at Object.<anonymous> (C:\Mobile\AttayaFiqriPradana_2210019\node_modules\react-native\cli.js:259:8)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  code: 'MODULE_NOT_FOUND',
+  path: '\\\\?\\C:\\Mobile\\AttayaFiqriPradana_2210019\\node_modules\\@react-native-community\\cli\\package.json',
+  requestPath: '@react-native-community/cli'
+}
+
+Node.js v22.19.0
